@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "349389099242",
+    "project_id": "turfspot-188f2",
+    "storage_bucket": "turfspot-188f2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:349389099242:android:dd945704409c0f21054793",
+        "android_client_info": {
+          "package_name": "com.example.footballfieldbooking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeNDHPCI2QY5AZ_NTAc8paPBlVrcg8SPA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
