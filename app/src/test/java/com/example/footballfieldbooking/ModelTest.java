@@ -12,7 +12,7 @@ public class ModelTest {
         Model model = new Model();
         double hourlyRate = 10.0;
         int hours = 2;
-        double expected = 18.0; 
+        double expected = 18.0;
 
         // Act
         double actual = model.calculateBookingTotal(hourlyRate, hours);

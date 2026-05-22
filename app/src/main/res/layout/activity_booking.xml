@@ -6,7 +6,6 @@
     android:background="@color/white"
     android:orientation="vertical"
     android:padding="24dp">
-
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -15,14 +14,12 @@
         android:textSize="24sp"
         android:textStyle="bold"
         android:layout_marginBottom="24dp"/>
-
     <com.google.android.material.card.MaterialCardView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         app:cardCornerRadius="12dp"
         app:cardElevation="2dp"
         android:layout_marginBottom="16dp">
-
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -34,7 +31,6 @@
                 android:text="@string/select_date"
                 android:textColor="@color/black"
                 android:textStyle="bold" />
-
             <Button
                 android:id="@+id/btnSelectDate"
                 style="@style/Widget.MaterialComponents.Button.TextButton"
@@ -45,34 +41,28 @@
                 app:icon="@drawable/ic_calendar" />
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>
-
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
         android:baselineAligned="false">
-
         <com.google.android.material.card.MaterialCardView
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:layout_marginEnd="8dp"
-            app:cardCornerRadius="12dp"
-            app:cardElevation="2dp">
-
+            app:cardCornerRadius="12dp">
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
                 android:padding="16dp">
-
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/start_time"
                     android:textColor="@color/black"
                     android:textStyle="bold" />
-
                 <TextView
                     android:id="@+id/tvStartTime"
                     android:layout_width="wrap_content"
@@ -82,28 +72,23 @@
                     android:textColor="@color/primary" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
-
         <com.google.android.material.card.MaterialCardView
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:layout_marginStart="8dp"
-            app:cardCornerRadius="12dp"
-            app:cardElevation="2dp">
-
+            app:cardCornerRadius="12dp">
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
                 android:padding="16dp">
-
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Duration (Hours)"
                     android:textColor="@color/black"
                     android:textStyle="bold" />
-
                 <EditText
                     android:id="@+id/etDuration"
                     android:layout_width="match_parent"
@@ -114,14 +99,12 @@
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
     </LinearLayout>
-
     <View
         android:layout_width="match_parent"
         android:layout_height="1dp"
         android:layout_marginTop="32dp"
         android:layout_marginBottom="32dp"
         android:background="#EEEEEE" />
-
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -130,7 +113,6 @@
         android:textSize="18sp"
         android:textStyle="bold"
         android:layout_marginBottom="16dp"/>
-
     <RelativeLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -149,7 +131,6 @@
             android:text="OMR 0"
             android:textColor="@color/black" />
     </RelativeLayout>
-
     <RelativeLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -167,7 +148,6 @@
             android:text="OMR 0"
             android:textColor="@color/primary" />
     </RelativeLayout>
-
     <RelativeLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -189,7 +169,6 @@
             android:textStyle="bold"
             android:textSize="20sp" />
     </RelativeLayout>
-
     <Button
         android:id="@+id/btnConfirmBooking"
         android:layout_width="match_parent"
@@ -199,5 +178,4 @@
         android:textAllCaps="false"
         android:textSize="18sp"
         app:cornerRadius="12dp"/>
-
 </LinearLayout>

@@ -1,0 +1,39 @@
+com.example.footballfieldbooking.app-jetified-viewpager2-1.0.0-0 C:\Users\mesum\.gradle\caches\transforms-3\00949277342b0e9dfd8b7a1b7c47a755\transformed\jetified-viewpager2-1.0.0\res
+com.example.footballfieldbooking.app-jetified-activity-1.8.0-1 C:\Users\mesum\.gradle\caches\transforms-3\057fdb9de336e60fc4487bb1511b23de\transformed\jetified-activity-1.8.0\res
+com.example.footballfieldbooking.app-core-1.9.0-2 C:\Users\mesum\.gradle\caches\transforms-3\0a5ad7a89aa8183998c1ce11396fd74f\transformed\core-1.9.0\res
+com.example.footballfieldbooking.app-transition-1.2.0-3 C:\Users\mesum\.gradle\caches\transforms-3\0f2c87a28a0f9487fc0863fc9fbe7be2\transformed\transition-1.2.0\res
+com.example.footballfieldbooking.app-jetified-play-services-base-18.1.0-4 C:\Users\mesum\.gradle\caches\transforms-3\2297b1b4fb42840d88c5fbe102adb683\transformed\jetified-play-services-base-18.1.0\res
+com.example.footballfieldbooking.app-jetified-emoji2-views-helper-1.2.0-5 C:\Users\mesum\.gradle\caches\transforms-3\3e35bb18b3a738960bf1ad5bc710b6cc\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.example.footballfieldbooking.app-jetified-appcompat-resources-1.6.1-6 C:\Users\mesum\.gradle\caches\transforms-3\40858c5aa3e8e0fe607c2671f140df5f\transformed\jetified-appcompat-resources-1.6.1\res
+com.example.footballfieldbooking.app-fragment-1.3.6-7 C:\Users\mesum\.gradle\caches\transforms-3\428e54e0c2168f857ce7329cfee38871\transformed\fragment-1.3.6\res
+com.example.footballfieldbooking.app-jetified-savedstate-1.2.1-8 C:\Users\mesum\.gradle\caches\transforms-3\4671013c57faf517680c515947ae0fa1\transformed\jetified-savedstate-1.2.1\res
+com.example.footballfieldbooking.app-jetified-lifecycle-process-2.6.1-9 C:\Users\mesum\.gradle\caches\transforms-3\549482ddf5bb976bc0de9fe32bb06c04\transformed\jetified-lifecycle-process-2.6.1\res
+com.example.footballfieldbooking.app-drawerlayout-1.1.1-10 C:\Users\mesum\.gradle\caches\transforms-3\56d3cdaa2a187e698e505e101b099ce7\transformed\drawerlayout-1.1.1\res
+com.example.footballfieldbooking.app-lifecycle-viewmodel-2.6.1-11 C:\Users\mesum\.gradle\caches\transforms-3\5cece6b6c479f5ae597f96c83ddb47d3\transformed\lifecycle-viewmodel-2.6.1\res
+com.example.footballfieldbooking.app-jetified-lifecycle-viewmodel-savedstate-2.6.1-12 C:\Users\mesum\.gradle\caches\transforms-3\7242d8847e5fed7d00f53d69c3ce97e8\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\res
+com.example.footballfieldbooking.app-recyclerview-1.1.0-13 C:\Users\mesum\.gradle\caches\transforms-3\78ac6de0467a4209f4379c25bbe5848f\transformed\recyclerview-1.1.0\res
+com.example.footballfieldbooking.app-lifecycle-livedata-core-2.6.1-14 C:\Users\mesum\.gradle\caches\transforms-3\7d68d9989da74339e813cf7ec55f0277\transformed\lifecycle-livedata-core-2.6.1\res
+com.example.footballfieldbooking.app-constraintlayout-2.1.4-15 C:\Users\mesum\.gradle\caches\transforms-3\8ff655c70e57449b041a33214db71699\transformed\constraintlayout-2.1.4\res
+com.example.footballfieldbooking.app-jetified-emoji2-1.2.0-16 C:\Users\mesum\.gradle\caches\transforms-3\a1586055c4ba7193d20b3412c2513290\transformed\jetified-emoji2-1.2.0\res
+com.example.footballfieldbooking.app-jetified-profileinstaller-1.3.0-17 C:\Users\mesum\.gradle\caches\transforms-3\a65add42b141892543d6454b9dd8d4db\transformed\jetified-profileinstaller-1.3.0\res
+com.example.footballfieldbooking.app-coordinatorlayout-1.1.0-18 C:\Users\mesum\.gradle\caches\transforms-3\b3abe90335974602d5ee421a68fc897f\transformed\coordinatorlayout-1.1.0\res
+com.example.footballfieldbooking.app-cardview-1.0.0-19 C:\Users\mesum\.gradle\caches\transforms-3\c07a74cd1c98336ee920b9950060bcb0\transformed\cardview-1.0.0\res
+com.example.footballfieldbooking.app-jetified-core-ktx-1.9.0-20 C:\Users\mesum\.gradle\caches\transforms-3\c22d22298b180033b450d2f77150c821\transformed\jetified-core-ktx-1.9.0\res
+com.example.footballfieldbooking.app-core-runtime-2.2.0-21 C:\Users\mesum\.gradle\caches\transforms-3\d0c840fdaf69acefe8f8afa30dd603b0\transformed\core-runtime-2.2.0\res
+com.example.footballfieldbooking.app-browser-1.4.0-22 C:\Users\mesum\.gradle\caches\transforms-3\d4b3fbdd7aae21821d1288618cd892c1\transformed\browser-1.4.0\res
+com.example.footballfieldbooking.app-jetified-startup-runtime-1.1.1-23 C:\Users\mesum\.gradle\caches\transforms-3\d694584ef0dc6c8202e0b4346badd868\transformed\jetified-startup-runtime-1.1.1\res
+com.example.footballfieldbooking.app-appcompat-1.6.1-24 C:\Users\mesum\.gradle\caches\transforms-3\db55f8276f4d38b7122fa9d100dcda87\transformed\appcompat-1.6.1\res
+com.example.footballfieldbooking.app-material-1.9.0-25 C:\Users\mesum\.gradle\caches\transforms-3\e97f068991e582a82872e2fb72028547\transformed\material-1.9.0\res
+com.example.footballfieldbooking.app-lifecycle-runtime-2.6.1-26 C:\Users\mesum\.gradle\caches\transforms-3\ea92f32d4b0dfc9c0c65c7c3e5dd3d0f\transformed\lifecycle-runtime-2.6.1\res
+com.example.footballfieldbooking.app-lifecycle-livedata-2.6.1-27 C:\Users\mesum\.gradle\caches\transforms-3\edcfdb7b6181d1badd10f9b00207b5a9\transformed\lifecycle-livedata-2.6.1\res
+com.example.footballfieldbooking.app-jetified-play-services-basement-18.1.0-28 C:\Users\mesum\.gradle\caches\transforms-3\ef09e669407485c133a2a28974afdb9d\transformed\jetified-play-services-basement-18.1.0\res
+com.example.footballfieldbooking.app-jetified-annotation-experimental-1.3.0-29 C:\Users\mesum\.gradle\caches\transforms-3\efd61add4743ae218c05dadc87b5ed8b\transformed\jetified-annotation-experimental-1.3.0\res
+com.example.footballfieldbooking.app-jetified-firebase-common-20.3.3-30 C:\Users\mesum\.gradle\caches\transforms-3\f55c1da3d1fc72bd3f8cb432e1e1b41c\transformed\jetified-firebase-common-20.3.3\res
+com.example.footballfieldbooking.app-pngs-31 E:\Mesum\Mobile App Assignment\app\build\generated\res\pngs\debug
+com.example.footballfieldbooking.app-res-32 E:\Mesum\Mobile App Assignment\app\build\generated\res\processDebugGoogleServices
+com.example.footballfieldbooking.app-resValues-33 E:\Mesum\Mobile App Assignment\app\build\generated\res\resValues\debug
+com.example.footballfieldbooking.app-packageDebugResources-34 E:\Mesum\Mobile App Assignment\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.footballfieldbooking.app-packageDebugResources-35 E:\Mesum\Mobile App Assignment\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.footballfieldbooking.app-debug-36 E:\Mesum\Mobile App Assignment\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.footballfieldbooking.app-debug-37 E:\Mesum\Mobile App Assignment\app\src\debug\res
+com.example.footballfieldbooking.app-main-38 E:\Mesum\Mobile App Assignment\app\src\main\res

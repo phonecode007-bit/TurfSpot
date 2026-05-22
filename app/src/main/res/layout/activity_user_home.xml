@@ -5,14 +5,24 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/background">
-
     <View
         android:id="@+id/topBar"
         android:layout_width="match_parent"
         android:layout_height="120dp"
         android:background="@color/primary"
         app:layout_constraintTop_toTopOf="parent" />
-
+    <ImageButton
+        android:id="@+id/btnLogoutUser"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_logout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@color/white"
+        android:contentDescription="Logout" />
     <TextView
         android:id="@+id/tvWelcomeUser"
         android:layout_width="wrap_content"
@@ -25,7 +35,6 @@
         android:textStyle="bold"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
-
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -34,7 +43,6 @@
         android:alpha="0.9"
         app:layout_constraintStart_toStartOf="@+id/tvWelcomeUser"
         app:layout_constraintTop_toBottomOf="@+id/tvWelcomeUser" />
-
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/searchCard"
         android:layout_width="match_parent"
@@ -45,7 +53,6 @@
         app:cardCornerRadius="12dp"
         app:cardElevation="4dp"
         app:layout_constraintTop_toBottomOf="@+id/topBar">
-
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent"
@@ -53,14 +60,12 @@
             android:orientation="horizontal"
             android:paddingStart="16dp"
             android:paddingEnd="16dp">
-
             <ImageView
                 android:layout_width="24dp"
                 android:layout_height="24dp"
                 android:src="@android:drawable/ic_menu_search"
                 app:tint="@color/text_hint"
-                android:contentDescription="Search Icon" />
-
+                android:contentDescription="Search" />
             <EditText
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
@@ -69,44 +74,24 @@
                 android:paddingStart="12dp"
                 android:paddingEnd="12dp"
                 android:textSize="16sp"
-                android:inputType="text"
-                android:autofillHints="none" />
+                android:inputType="text" />
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>
-
-    <TextView
-        android:id="@+id/tvPopularPitches"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="24dp"
-        android:layout_marginTop="24dp"
-        android:text="@string/popular_pitches"
-        android:textColor="@color/black"
-        android:textSize="18sp"
-        android:textStyle="bold"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/searchCard" />
-
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rvPitches"
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_marginTop="8dp"
+        android:layout_marginTop="24dp"
         android:paddingStart="16dp"
         android:paddingEnd="16dp"
         android:clipToPadding="false"
         app:layout_constraintBottom_toTopOf="@+id/bottomNavigation"
-        app:layout_constraintTop_toBottomOf="@+id/tvPopularPitches"
-        tools:listitem="@layout/item_pitch" />
-
+        app:layout_constraintTop_toBottomOf="@+id/searchCard" />
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottomNavigation"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@color/white"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:menu="@menu/bottom_nav_menu"
-        app:itemIconTint="@color/primary"
-        app:itemTextColor="@color/primary"/>
-
+        app:menu="@menu/bottom_nav_menu" />
 </androidx.constraintlayout.widget.ConstraintLayout>

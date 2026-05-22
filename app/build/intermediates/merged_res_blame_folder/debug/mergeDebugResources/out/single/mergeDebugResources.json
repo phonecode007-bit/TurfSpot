@@ -1,0 +1,118 @@
+[
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/drawable_ic_logout.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/drawable/ic_logout.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/drawable_status_background_confirmed.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/drawable/status_background_confirmed.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/drawable_ic_lock.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/layout_activity_login.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/drawable_ic_person.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/layout_activity_pitch_detail.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/layout/activity_pitch_detail.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/drawable_ic_calendar.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/drawable_ic_history.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/drawable/ic_history.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/layout_activity_admin_add_pitch.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/layout/activity_admin_add_pitch.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/drawable_ic_back.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/layout_activity_signup.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/drawable_ic_home.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/drawable_top_rounded_background.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/drawable/top_rounded_background.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/layout_item_booking.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/layout/item_booking.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/drawable_circle_background.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/drawable/circle_background.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/layout_activity_booking.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/layout/activity_booking.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/layout_activity_splash.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/layout_item_pitch_admin.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/layout/item_pitch_admin.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/layout_activity_admin_home.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/layout/activity_admin_home.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/layout_activity_main.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/layout_activity_user_home.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/layout/activity_user_home.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/drawable_ic_email.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/drawable/ic_email.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/layout_activity_user_bookings.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/layout/activity_user_bookings.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/layout_item_pitch.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/layout/item_pitch.xml"
+    },
+    {
+        "merged": "com.example.footballfieldbooking.app-debug-36:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.example.footballfieldbooking.app-main-38:/menu/bottom_nav_menu.xml"
+    }
+]

@@ -6,19 +6,16 @@
     android:layout_height="match_parent"
     android:background="@color/background"
     android:orientation="vertical">
-
     <com.google.android.material.appbar.AppBarLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@color/white">
-
         <androidx.appcompat.widget.Toolbar
             android:id="@+id/toolbarUserBookings"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
             app:title="@string/my_bookings"
             app:titleTextColor="@color/black">
-
             <ImageButton
                 android:id="@+id/btnBackBookings"
                 android:layout_width="48dp"
@@ -29,13 +26,10 @@
                 android:contentDescription="@string/back_button" />
         </androidx.appcompat.widget.Toolbar>
     </com.google.android.material.appbar.AppBarLayout>
-
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rvUserBookings"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:padding="16dp"
-        android:clipToPadding="false"
-        tools:listitem="@layout/item_booking" />
-
+        android:clipToPadding="false" />
 </LinearLayout>
